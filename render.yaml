@@ -1,0 +1,10 @@
+# Configurazione per Render.com: con il link "Deploy to Render" il server si crea da solo.
+services:
+  - type: web
+    name: nova-strike-server
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
