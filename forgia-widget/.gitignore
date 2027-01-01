@@ -1,0 +1,6 @@
+# Keep only the widget's own files; the rest is written by the widget checker.
+*
+!.gitignore
+!widget.js
+!widget.json
+!preview.json
